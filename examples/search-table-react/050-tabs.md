@@ -160,7 +160,7 @@ export default Demo
 
 ## 仅显示列设置与刷新
 
-仅显示列设置与刷新，下划线样式请添加类名删除。
+仅显示列设置与刷新。
 
 ```tsx
 import { sleep } from '@examples/utils'
@@ -193,7 +193,7 @@ export default Demo
 
 ## 自定义左侧内容
 
-使用 `leftExtraContent` 属性可自定义左侧内容，下划线样式请按需删除。
+使用 `leftExtraContent` 属性可自定义左侧内容。
 
 ```tsx
 import { sleep } from '@examples/utils'
