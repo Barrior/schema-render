@@ -23,6 +23,7 @@ export function createActionItem(item: IActionItem, index: number) {
       key={index}
       type="link"
       size="small"
+      eventLoading={!confirmAgain}
       {...omit(restItem, 'isShow')}
       onClick={(e) => !confirmAgain && onClick?.(e)}
     >

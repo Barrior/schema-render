@@ -344,4 +344,5 @@ export default Demo
 | **isShow**       | 是否展示                                                                                   | `boolean`                                                    |
 | **confirmAgain** | 是否增加「二次确认」                                                                       | `boolean`                                                    |
 | **confirmProps** | 二次确认属性，对应 Antd [Popconfirm](https://ant.design/components/popconfirm-cn#api) 属性 | `object`                                                     |
+| **eventLoading** | 事件 loading 效果                                                                          | `boolean`                                                    |
 | **onClick**      | 点击事件，返回 Promise 将添加 loading 效果                                                 | `(event: React.MouseEvent<HTMLElement, MouseEvent>) => void` |

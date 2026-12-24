@@ -73,4 +73,5 @@ toc: content
 | **isShow**       | 是否显示                                        | `boolean`                                                               | -          |
 | **confirmAgain** | 是否增加「二次确认」                            | `boolean`                                                               | -          |
 | **confirmProps** | 二次确认 Antd Popconfirm 组件参数               | `Omit<PopconfirmProps, 'onConfirm'>`                                    | -          |
+| **eventLoading** | 事件 loading 效果                               | `boolean`                                                               | `true`     |
 | **onClick**      | 点击事件，返回 `Promise`，则增加 `loading` 效果 | `(event: MouseEvent<HTMLElement, MouseEvent>) => void \| Promise<void>` | -          |
