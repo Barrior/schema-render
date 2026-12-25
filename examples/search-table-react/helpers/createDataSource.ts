@@ -17,7 +17,7 @@ export default function createDataSource(
       id,
       supplier_name: `${random}有限公司`,
       supplier_code: random,
-      bill_no: `B${Date.now()}`,
+      bill_no: `B${Date.now()}${i}`,
       bill_type: Math.random() > 0.5 ? '采购单' : '退货单',
       bill_date: date,
       bill_status: Math.random() > 0.5 ? '已提交' : '待提交',
